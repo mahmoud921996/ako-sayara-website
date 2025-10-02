@@ -14,3 +14,17 @@
     font-size: #{math.div($i, 16)}rem !important;
   }
 }
+
+// Mixin for backdrop blur with vendor prefix
+@mixin backdrop-blur($blur) {
+  backdrop-filter: blur(#{$blur}px);
+  -webkit-backdrop-filter: blur(#{$blur}px);
+}
+
+// Generate utility classes dynamically for blur values from 0 to 100 in 10px increments
+@for $i from 0 through 10 {
+  $blur-value: $i * 10;
+  .backdrop-blur-#{$blur-value} {
+    @include backdrop-blur($blur-value);
+  }
+}

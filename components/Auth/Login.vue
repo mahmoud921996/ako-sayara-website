@@ -1,10 +1,5 @@
 <template>
-  <v-container class="fill-height bg-effect position-relative" fluid>
-    <v-img
-      src="~/assets/background/Pattern.svg"
-      class="position-absolute top-0 right-0"
-      width="300"
-    ></v-img>
+
     <v-row align="center" justify="center">
       <v-col cols="12" sm="8" md="4" class="pa-3 boxShadow rounded-lg">
         <v-card class="elevation-6 pa-6" rounded="lg">
@@ -59,7 +54,7 @@
         </v-card>
       </v-col>
     </v-row>
-  </v-container>
+
 </template>
 
 <script setup>

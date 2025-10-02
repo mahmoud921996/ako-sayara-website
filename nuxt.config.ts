@@ -49,7 +49,7 @@ export default defineNuxtConfig({
 
   runtimeConfig: {
     public: {
-      appName: 'Ako Sayara', 
+      appName: "Ako Sayara",
       apiBase: process.env.API_BASE || "https://api.example.com",
       apiBaseImage: process.env.API_BASE_IMAGE || "https://api.example.com",
     },
@@ -63,20 +63,19 @@ export default defineNuxtConfig({
     "~/assets/scss/main.scss", // Your global CSS file with layer definitions
     "~/assets/scss/mixins.scss", // Your global CSS file with layer definitions
     "~/assets/css/toast-custom.css",
-  
   ],
 
   i18n: {
     vueI18n: "./i18n.config.ts",
     strategy: "no_prefix",
     defaultLocale: "ar",
-    langDir: "locales", 
-       locales: [
+    langDir: "locales",
+    locales: [
       { code: "en", file: "en.json", name: "English" },
       { code: "ar", file: "ar.json", name: "العربية" },
     ],
     lazy: true,
-    detectBrowserLanguage: false
+    detectBrowserLanguage: false,
   },
 
   veeValidate: {
@@ -91,106 +90,105 @@ export default defineNuxtConfig({
     },
   },
 
-//   vuetify: {
-//     moduleOptions: {
-//       styles: "sass",
-//     },
-   
-//     vuetifyOptions: {
-//       locale: {
-//         rtl: {
-//           ar: true,
-//         },
-//       },
-//     vuetifyOptions: {
-//       locale: {
-//         rtl: {
-//           ar: true,
-//         },
-//       },
-//       display: {
-//         thresholds: {
-//           xs: 0,
-//           sm: 360, // A small mobile size
-//           md: 960, // This is now your effective "default" or "base" layout size
-//           lg: 1280,
-//           xl: 1920,
-//         },
-//       },
-//       theme: {
-//         defaultTheme: "light",
-//         themes: {
-//           light: {
-//             colors: {
-//               primary: "#2386F0", // Blue
-//               secondary: "#539FF0", // Grey
-//                tretiry:"#69A3E2",
-//              bg_main:"#FAFAFA",
-//              bg_gray:"#F5F5F5",
-//              bg_white:"#FFFFFF",
-//              effect:"#e3ebf970",
-//              "green-100":"#E4FFE0",
-//              "green-500":"#6BBC61",
-//              "red-100":"#FFEEEF",
-//              "red-500":"#F25661",
-//               "yellow-100":"#FFF3DB",
-//              "yellow-500":"#F5A623",
-//              "blue_shade":"#69a3e21a",
-//              "green_shade":"#e4ffe061",
-//              "black_10":"#0000001a",
-//              "black_50":"#00000066",
-//              "body":"#797978",
-//              "Body_invers":"#ffffff99",
-//               "brand":"#2386F0",
-//              "disabled":"#E8EBED",
-//              "hint":"#1f1f1e5e",
-//              "hint_invers":"#ffffff5e",
-//              "stroke":"#1f1f1e1f",
-//              "stroke_invers":"#ffffff1f",
-//              "title":"#1f1f1ede",
-//              "title_invers":"#ffffffde",
-//              "white":"#ffffff"
-            
-//             },
-//           },
-//           dark: {
-//             colors: {
-//              primary: "#2386F0", // Blue
-//               secondary: "#539FF0", // Grey
-//                tretiry:"#69A3E2",
-//              bg_main:"#1C1E21",
-//              bg_gray:"#202327",
-//              bg_white:"#2A2D32",
-//              effect:"#272a3070",
-//              "green-100":"#323E38",
-//              "green-500":"#6BBC61",
-//              "red-100":"#423238",
-//              "red-500":"#F25661",
-//               "yellow-100":"#3F3931",
-//              "yellow-500":"#F5A623",
-//              "blue_shade":"#437eb81a",
-//              "green_shade":"#6bbc6126",
-//              "black_10":"#00000026",
-//              "black_50":"#00000026",
-//              "body":"#AAABAD",
-//              "Body_invers":"#1f1f1e99",
-//              "brand":"#FFFFFF",
-//              "disabled":"#313538",
-//              "hint":"#ffffff5e",
-//              "hint_invers":"#1f1f1e5e",
-//              "stroke":"#ffffff",
-//              "stroke_invers":"#ffffff1f",
-//              "title":"#ffffffde",
-//              "title_invers":"#ffffffde",
-//              "white":"#ffffff"
-//             },
-//           },
-//         },
-//       },
-//     },
-//   },
-// },
+  //   vuetify: {
+  //     moduleOptions: {
+  //       styles: "sass",
+  //     },
 
+  //     vuetifyOptions: {
+  //       locale: {
+  //         rtl: {
+  //           ar: true,
+  //         },
+  //       },
+  //     vuetifyOptions: {
+  //       locale: {
+  //         rtl: {
+  //           ar: true,
+  //         },
+  //       },
+  //       display: {
+  //         thresholds: {
+  //           xs: 0,
+  //           sm: 360, // A small mobile size
+  //           md: 960, // This is now your effective "default" or "base" layout size
+  //           lg: 1280,
+  //           xl: 1920,
+  //         },
+  //       },
+  //       theme: {
+  //         defaultTheme: "light",
+  //         themes: {
+  //           light: {
+  //             colors: {
+  //               primary: "#2386F0", // Blue
+  //               secondary: "#539FF0", // Grey
+  //                tretiry:"#69A3E2",
+  //              bg_main:"#FAFAFA",
+  //              bg_gray:"#F5F5F5",
+  //              bg_white:"#FFFFFF",
+  //              effect:"#e3ebf970",
+  //              "green-100":"#E4FFE0",
+  //              "green-500":"#6BBC61",
+  //              "red-100":"#FFEEEF",
+  //              "red-500":"#F25661",
+  //               "yellow-100":"#FFF3DB",
+  //              "yellow-500":"#F5A623",
+  //              "blue_shade":"#69a3e21a",
+  //              "green_shade":"#e4ffe061",
+  //              "black_10":"#0000001a",
+  //              "black_50":"#00000066",
+  //              "body":"#797978",
+  //              "Body_invers":"#ffffff99",
+  //               "brand":"#2386F0",
+  //              "disabled":"#E8EBED",
+  //              "hint":"#1f1f1e5e",
+  //              "hint_invers":"#ffffff5e",
+  //              "stroke":"#1f1f1e1f",
+  //              "stroke_invers":"#ffffff1f",
+  //              "title":"#1f1f1ede",
+  //              "title_invers":"#ffffffde",
+  //              "white":"#ffffff"
+
+  //             },
+  //           },
+  //           dark: {
+  //             colors: {
+  //              primary: "#2386F0", // Blue
+  //               secondary: "#539FF0", // Grey
+  //                tretiry:"#69A3E2",
+  //              bg_main:"#1C1E21",
+  //              bg_gray:"#202327",
+  //              bg_white:"#2A2D32",
+  //              effect:"#272a3070",
+  //              "green-100":"#323E38",
+  //              "green-500":"#6BBC61",
+  //              "red-100":"#423238",
+  //              "red-500":"#F25661",
+  //               "yellow-100":"#3F3931",
+  //              "yellow-500":"#F5A623",
+  //              "blue_shade":"#437eb81a",
+  //              "green_shade":"#6bbc6126",
+  //              "black_10":"#00000026",
+  //              "black_50":"#00000026",
+  //              "body":"#AAABAD",
+  //              "Body_invers":"#1f1f1e99",
+  //              "brand":"#FFFFFF",
+  //              "disabled":"#313538",
+  //              "hint":"#ffffff5e",
+  //              "hint_invers":"#1f1f1e5e",
+  //              "stroke":"#ffffff",
+  //              "stroke_invers":"#ffffff1f",
+  //              "title":"#ffffffde",
+  //              "title_invers":"#ffffffde",
+  //              "white":"#ffffff"
+  //             },
+  //           },
+  //         },
+  //       },
+  //     },
+  //   },
+  // },
 
   vuetify: {
     moduleOptions: {
@@ -223,7 +221,7 @@ export default defineNuxtConfig({
               bg_main: "#FAFAFA",
               bg_gray: "#F5F5F5",
               bg_white: "#FFFFFF",
-              effect: "#e3ebf970", // <-- سيتم تفعيله الآن
+              effect: "rgba(227, 235, 248, 0.44)", // <-- سيتم تفعيله الآن
               "green-100": "#E4FFE0",
               "green-500": "#6BBC61",
               "red-100": "#FFEEEF",
@@ -283,24 +281,24 @@ export default defineNuxtConfig({
       },
     },
   },
-  
-  aos: {
-    disable: false, 
-    startEvent: "DOMContentLoaded", 
-    initClassName: "aos-init", 
-    animatedClassName: "aos-animate", 
-    useClassNames: false, 
-    disableMutationObserver: false, 
-    debounceDelay: 50,
-    throttleDelay: 99, 
 
-    offset: 120, 
+  aos: {
+    disable: false,
+    startEvent: "DOMContentLoaded",
+    initClassName: "aos-init",
+    animatedClassName: "aos-animate",
+    useClassNames: false,
+    disableMutationObserver: false,
+    debounceDelay: 50,
+    throttleDelay: 99,
+
+    offset: 120,
     delay: 0,
-    duration: 400, 
+    duration: 400,
     easing: "ease",
-    once: false, 
-    mirror: false, 
-    anchorPlacement: "top-bottom", 
+    once: false,
+    mirror: false,
+    anchorPlacement: "top-bottom",
   },
 
   build: {
@@ -320,5 +318,4 @@ export default defineNuxtConfig({
       },
     },
   },
-
 });
