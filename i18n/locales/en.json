@@ -1,0 +1,16 @@
+{
+  "validation": {
+    "required": "The {field} field is required",
+    "email": "The {field} must be a valid email",
+    "min": "The {field} must be at least {length} characters",
+    "max": "The {field} may not be greater than {length} characters",
+    "numeric": "The {field} must be a number",
+    "digits": "The {field} field must be exactly {length} digits",
+
+    "invalid_phone": "Invalid phone number for selected country"
+  },
+  "locale": {
+    "ar": "Arabic",
+    "en": "English"
+  }
+}

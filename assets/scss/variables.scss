@@ -1,0 +1,70 @@
+$light-theme: (
+  "primary": #2386f0,
+  "secondary": #539ff0,
+  "tretiry": #69a3e2,
+  "bg_main": #fafafa,
+  "bg_gray": #f5f5f5,
+  "bg_white": #ffffff,
+  "effect": #e3ebf970,
+  "green-100": #e4ffe0,
+  "green-500": #6bbc61,
+  "red-100": #ffeeef,
+  "red-500": #f25661,
+  "yellow-100": #fff3db,
+  "yellow-500": #f5a623,
+  "blue_shade": #69a3e21a,
+  "green_shade": #e4ffe061,
+  "black_10": #0000001a,
+  "black_50": #00000066,
+  "body": #797978,
+  "Body_invers": #ffffff99,
+  "brand": #2386f0,
+  "disabled": #e8ebed,
+  "hint": #1f1f1e5e,
+  "hint_invers": #ffffff5e,
+  "stroke": #1f1f1e1f,
+  "stroke_invers": #ffffff1f,
+  "title": #1f1f1ede,
+  "title_invers": #ffffffde,
+  "white": #ffffff,
+);
+
+// Dark Theme Variables
+$dark-theme: (
+  "primary": #2386f0,
+  "secondary": #539ff0,
+  "tretiry": #69a3e2,
+  "bg_main": #1c1e21,
+  "bg_gray": #202327,
+  "bg_white": #2a2d32,
+  "effect": #272a3070,
+  "green-100": #323e38,
+  "green-500": #6bbc61,
+  "red-100": #423238,
+  "red-500": #f25661,
+  "yellow-100": #3f3931,
+  "yellow-500": #f5a623,
+  "blue_shade": #437eb81a,
+  "green_shade": #6bbc6126,
+  "black_10": #00000026,
+  "black_50": #00000026,
+  "body": #aaabad,
+  "Body_invers": #1f1f1e99,
+  "brand": #ffffff,
+  "disabled": #313538,
+  "hint": #ffffff5e,
+  "hint_invers": #1f1f1e5e,
+  "stroke": #ffffff,
+  "stroke_invers": #ffffff1f,
+  "title": #ffffffde,
+  "title_invers": #ffffffde,
+  "white": #ffffff,
+);
+
+@function light-theme($key) {
+  @return map-get($light-theme, $key);
+}
+
+@function dark-theme($key) {
+  @return map-get($dark-theme, $key);
+}

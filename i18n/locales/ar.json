@@ -1,0 +1,16 @@
+{
+  "validation": {
+    "required": "حقل {field} مطلوب",
+    "email": "يجب أن يكون {field} بريدًا إلكترونيًا صالحًا",
+    "min": "يجب أن يكون {field} على الأقل {length} أحرف",
+    "max": "لا يجوز أن يكون {field} أكبر من {length} أحرف",
+    "numeric": "يجب أن يكون {field} رقمًا",
+    "digits": "حقل {field} يجب أن يتكون من {length} أرقام بالضبط",
+    "phoneNumber": "رقم {field} غير صالح",
+    "invalid_phone": "رقم هاتف غير صالح للدولة المحددة"
+  },
+  "locale": {
+    "ar": "العربية",
+    "en": "الإنجليزية"
+  }
+}

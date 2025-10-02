@@ -1,0 +1,74 @@
+:root {
+  --primary: #004348 !important;
+  --secondary: #F0F4FF !important;
+}
+
+body, html, * {
+  font-family: 'Cairo', sans-serif !important;
+}
+
+.page-enter-active,
+.page-leave-active {
+  transition: opacity .8s ease;
+}
+.page-enter-from,
+.page-leave-to {
+  opacity: 0;
+}
+
+.v-toolbar__extension{
+  height: 70px !important;
+}
+
+.scaled {
+  transform: scale(1.08); /* Scales to 110% when clicked */
+  transition: transform 0.3s ease-in-out;
+}
+
+.font-weight-600 {
+  font-weight: 600 !important;
+}
+
+/* .filter-drawer{
+  width: 320px !important;
+  transform: translateX(320px);
+} */
+
+.v-breadcrumbs-item--disabled {
+  opacity: 1 !important;
+}
+
+.font-size-2{
+  font-size: 2rem !important;
+}
+
+.box-shadow{
+  box-shadow: -4px -4px 40px 0px rgba(0, 0, 0, 0.04), 4px 4px 40px 0px rgba(0, 0, 0, 0.04) !important;
+}
+
+.green_linear {
+  background: linear-gradient(
+    90deg,
+    rgba(203, 255, 220, 0.6) 0%,
+    rgba(226, 234, 255, 0.6) 100%
+  ) !important;
+}
+/* 
+.v-bottom-navigation{
+  width: auto !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  bottom: 20px !important;
+} */
+ 
+label .required-star {
+  color: red;
+}
+
+.force-ltr {
+  direction: ltr !important;
+}
+
+.v-bottom-navigation__content {
+  justify-content: space-evenly !important;
+}

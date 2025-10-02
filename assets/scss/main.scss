@@ -1,0 +1,12 @@
+.boxShadow {
+  box-shadow: 0 0 4px 0 rgba($color: #000000, $alpha: 0.25);
+}
+
+.gradient-button {
+  background-image: linear-gradient(
+    0.01turn,
+    #6e6cd8,
+    #40a0ef,
+    #77e1ee
+  ) !important;
+}
